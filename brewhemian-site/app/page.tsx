@@ -1,27 +1,27 @@
 export default function BrewhemianCaravanLandingPage() {
   const upcomingStops = [
     {
-      day: "Friday",
-      time: "4:00 PM – 10:00 PM",
+      day: "Saturday",
+      time: "4:00 PM – 3:00 AM",
       place: "Cebu IT Park Central Lawn",
-      note: "Sunset tea service, coffee bar, and evening shisha lounge",
+      note: "Picnic mats open all afternoon with poetry and book reading sessions",
       next: true,
     },
     {
-      day: "Saturday",
-      time: "3:00 PM – 10:30 PM",
+      day: "Sunday",
+      time: "3:00 PM – 3:00 AM",
       place: "Fuente Osmeña Circle",
-      note: "Picnic mats open all afternoon with live acoustic set at 7 PM",
+      note: "Sunset tea service, coffee bar, and evening shisha lounge",
     },
     {
-      day: "Sunday",
-      time: "8:00 AM – 2:00 PM",
+      day: "Wednesday",
+      time: "5:00 AM – 9:00 AM",
       place: "Cebu Business Park Green Space",
       note: "Slow morning brews, herbal teas, and brunch pairings",
     },
     {
-      day: "Wednesday",
-      time: "5:00 PM – 10:00 PM",
+      day: "Friday",
+      time: "5:00 PM – 11:00 PM",
       place: "Plaza Independencia",
       note: "Midweek moonlight hangout with signature chai and spiced coffee",
     },
@@ -29,10 +29,10 @@ export default function BrewhemianCaravanLandingPage() {
 
   const events = [
     {
-      title: "Sunset Sips & Smoke",
+      title: "Open Park Poetry",
       date: "March 20",
       description:
-        "A golden-hour gathering with house tea blends, shisha specials, and a mellow acoustic playlist under the trees.",
+        "An intimate evening of spoken word, soft lights, and comforting brews in the caravan lounge.",
     },
     {
       title: "Boho Blanket Night",
@@ -41,10 +41,10 @@ export default function BrewhemianCaravanLandingPage() {
         "Bring your friends, claim a picnic mat, and enjoy coffee flights, tea samplers, and lantern-lit lounging.",
     },
     {
-      title: "Open Park Poetry",
+      title: "Sunset Sips & Smoke",
       date: "March 28",
       description:
-        "An intimate evening of spoken word, soft lights, and comforting brews in the caravan lounge.",
+        "A golden-hour gathering with house tea blends, shisha specials, and a mellow acoustic playlist under the trees.",
     },
   ];
 
@@ -85,8 +85,7 @@ export default function BrewhemianCaravanLandingPage() {
               The <span className="text-[#8f5f3d]">Brewhemian</span> Caravan
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-[#5a4637] md:text-xl">
-              A roaming bohemian café experience made for parks, picnic mats, slow pours,
-              dreamy tea rituals, and laid-back evenings under the sky.
+              A roaming bohemian café experience. Picnic mats in the park, coffee or tea, poetry and music, and laid-back evenings under the open sky.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -105,10 +104,7 @@ export default function BrewhemianCaravanLandingPage() {
             </div>
 
             <div className="mt-10 grid max-w-2xl gap-4 sm:grid-cols-3">
-              <div className="rounded-3xl border border-[#dbcbb4] bg-white/60 p-5 backdrop-blur-sm">
-                <div className="text-2xl font-semibold">4x</div>
-                <div className="mt-1 text-sm text-[#6b5748]">park stops every week</div>
-              </div>
+
               <div className="rounded-3xl border border-[#dbcbb4] bg-white/60 p-5 backdrop-blur-sm">
                 <div className="text-2xl font-semibold">Sunset</div>
                 <div className="mt-1 text-sm text-[#6b5748]">sessions with shisha & tea</div>
@@ -174,15 +170,15 @@ export default function BrewhemianCaravanLandingPage() {
       <section className="border-y border-[#decdb5] bg-[#efe4d2]">
         <div className="mx-auto grid max-w-7xl gap-6 px-6 py-14 lg:grid-cols-[0.9fr_1.1fr] lg:px-10">
           <div>
-            <p className="text-sm uppercase tracking-[0.22em] text-[#8f5f3d]">Why people stay awhile</p>
-            <h2 className="mt-2 text-3xl font-semibold md:text-4xl">More than a food truck</h2>
+            <p className="text-sm uppercase tracking-[0.22em] text-[#8f5f3d]">A little pocket of calm in the park.</p>
+            <h2 className="mt-2 text-3xl font-semibold md:text-4xl">The Brewhemian Lifestyle</h2>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             {[
               "Layered picnic mats and floor seating for slow, social hangs",
-              "Coffee, tea, and shisha served in a warm nomadic lounge atmosphere",
+              "A café experience made for the kind of moments people return for.",
+              "Coffee, tea, and shisha served in a soft, instagram-worthy atmosphere",
               "Seasonal park pop-ups with music, poetry, and intimate community nights",
-              "A soft, photogenic brand experience built for sunsets and repeat visitors",
             ].map((item) => (
               <div key={item} className="rounded-[1.5rem] border border-[#d7c0a2] bg-[#f8f3ea] p-5 text-[#564536]">
                 {item}
